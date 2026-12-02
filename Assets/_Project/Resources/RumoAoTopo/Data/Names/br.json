@@ -1,0 +1,26 @@
+{
+  "id": "br",
+  "nicknameChance": 0.12,
+  "singleNameChance": 0.35,
+  "firstNames": [
+    "Gabriel", "Lucas", "Matheus", "Pedro", "Guilherme", "Rafael", "Felipe", "Gustavo", "Bruno", "João",
+    "Vinícius", "Thiago", "Leonardo", "Eduardo", "Rodrigo", "Diego", "André", "Caio", "Daniel", "Henrique",
+    "Igor", "Juliano", "Kaio", "Luan", "Marcelo", "Murilo", "Nathan", "Otávio", "Paulo", "Renan",
+    "Samuel", "Victor", "Wesley", "Yuri", "Alex", "Arthur", "Breno", "Cauã", "Davi", "Emerson",
+    "Fábio", "Hugo", "Ítalo", "Jean", "Kauã", "Léo", "Maicon", "Nícolas", "Patrick", "Raul",
+    "Sérgio", "Talles", "Wallace", "Everton", "Cristian", "Danilo", "Fernando", "Gilberto", "Heitor", "Jonas",
+    "Lorenzo", "Miguel", "Natan", "Pablo", "Ramon", "Robson", "Ruan", "Tales", "Valdir", "Wendel"
+  ],
+  "lastNames": [
+    "Silva", "Santos", "Oliveira", "Souza", "Lima", "Pereira", "Ferreira", "Costa", "Rodrigues", "Almeida",
+    "Nascimento", "Carvalho", "Araújo", "Ribeiro", "Gomes", "Martins", "Barbosa", "Rocha", "Dias", "Moreira",
+    "Cardoso", "Teixeira", "Correia", "Mendes", "Cavalcanti", "Freitas", "Pinto", "Monteiro", "Vieira", "Batista",
+    "Nunes", "Moura", "Campos", "Castro", "Andrade", "Machado", "Ramos", "Fonseca", "Rezende", "Siqueira",
+    "Bezerra", "Farias", "Xavier", "Sales", "Coelho", "Brito", "Tavares", "Peixoto", "Queiroz", "Lopes",
+    "Assis", "Guimarães", "Borges", "Medeiros", "Pacheco", "Sampaio", "Viana", "Fagundes", "Macedo", "Prado"
+  ],
+  "nicknames": [
+    "Biel", "Juninho", "Netinho", "Alemão", "Baiano", "Paraíba", "Mineiro", "Gaúcho", "Careca", "Magrão",
+    "Tatu", "Zeca", "Pirulito", "Toninho", "Fumaça", "Foguinho", "Canela", "Pipoca", "Ligeirinho", "Xodó"
+  ]
+}

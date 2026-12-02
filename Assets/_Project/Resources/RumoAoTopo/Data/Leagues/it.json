@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": {
+    "id": "it",
+    "displayName": "Itália",
+    "nameBankId": "it",
+    "leagues": [
+      {
+        "id": "it_1",
+        "displayName": "Liga Calcio Itália",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 88,
+        "clubIds": [
+          "it_ata",
+          "it_bol",
+          "it_cag",
+          "it_com",
+          "it_cre",
+          "it_fio",
+          "it_gen",
+          "it_ver",
+          "it_int",
+          "it_juv",
+          "it_laz",
+          "it_lec",
+          "it_mil",
+          "it_nap",
+          "it_par",
+          "it_pis",
+          "it_rom",
+          "it_sas",
+          "it_tor",
+          "it_udi"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "it_ata", "name": "Atalantense", "city": "Bérgamo", "shortName": "ATA", "reputation": 82, "budget": 23500000, "primary": "#1E71B8", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "mountain", "seed": 141}, "stadiumName": "Stadio Atalantense"},
+    {"id": "it_bol", "name": "Bolonhês", "city": "Bolonha", "shortName": "BOL", "reputation": 76, "budget": 20200000, "primary": "#A21C26", "secondary": "#1A2F48", "shorts": "#FFFFFF", "socks": "#1A2F48", "pattern": "halves", "crest": {"shape": "shield", "symbol": "mountain", "seed": 142}, "stadiumName": "Stadio Bolonhês"},
+    {"id": "it_cag", "name": "Cagliaritano", "city": "Cagliari", "shortName": "CAG", "reputation": 64, "budget": 14300000, "primary": "#A6192E", "secondary": "#002350", "shorts": "#002350", "socks": "#002350", "pattern": "halves", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 143}, "stadiumName": "Stadio Cagliaritano"},
+    {"id": "it_com", "name": "Comense", "city": "Como", "shortName": "COM", "reputation": 70, "budget": 17200000, "primary": "#003B7B", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#003B7B", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 144}, "stadiumName": "Stadio Comense"},
+    {"id": "it_cre", "name": "Cremonês", "city": "Cremona", "shortName": "CRE", "reputation": 60, "budget": 12600000, "primary": "#C8102E", "secondary": "#A7A9AC", "shorts": "#FFFFFF", "socks": "#C8102E", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 145}, "stadiumName": "Stadio Cremonês"},
+    {"id": "it_fio", "name": "Fiorentino", "city": "Florença", "shortName": "FIO", "reputation": 78, "budget": 21300000, "primary": "#482E92", "secondary": "#FFFFFF", "shorts": "#482E92", "socks": "#482E92", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 146}, "stadiumName": "Stadio Fiorentino"},
+    {"id": "it_gen", "name": "Genovês", "city": "Gênova", "shortName": "GEN", "reputation": 66, "budget": 15200000, "primary": "#A1162A", "secondary": "#001C3D", "shorts": "#001C3D", "socks": "#001C3D", "pattern": "halves", "crest": {"shape": "shield", "symbol": "mountain", "seed": 147}, "stadiumName": "Stadio Genovês"},
+    {"id": "it_ver", "name": "Hellas Veronês", "city": "Verona", "shortName": "VER", "reputation": 62, "budget": 13500000, "primary": "#002B5C", "secondary": "#FCD116", "shorts": "#002B5C", "socks": "#FCD116", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 148}, "stadiumName": "Stadio Hellas Veronês"},
+    {"id": "it_int", "name": "Inter Milanês", "city": "Milão", "shortName": "INT", "reputation": 90, "budget": 28400000, "primary": "#010E80", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 149}, "stadiumName": "Stadio Inter Milanês"},
+    {"id": "it_juv", "name": "Juventina", "city": "Turim", "shortName": "JUV", "reputation": 88, "budget": 27100000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 150}, "stadiumName": "Stadio Juventina"},
+    {"id": "it_laz", "name": "Lazial", "city": "Roma", "shortName": "LAZ", "reputation": 80, "budget": 22400000, "primary": "#87D8F7", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#87D8F7", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 151}, "stadiumName": "Stadio Lazial"},
+    {"id": "it_lec", "name": "Leccense", "city": "Lecce", "shortName": "LEC", "reputation": 62, "budget": 13500000, "primary": "#F7D116", "secondary": "#D21E2B", "shorts": "#D21E2B", "socks": "#D21E2B", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "mountain", "seed": 152}, "stadiumName": "Stadio Leccense"},
+    {"id": "it_mil", "name": "AC Milanês", "city": "Milão", "shortName": "MIL", "reputation": 86, "budget": 25900000, "primary": "#FB090B", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 153}, "stadiumName": "Stadio AC Milanês"},
+    {"id": "it_nap", "name": "Napolitano", "city": "Nápoles", "shortName": "NAP", "reputation": 88, "budget": 27100000, "primary": "#12A0D7", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#12A0D7", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 154}, "stadiumName": "Stadio Napolitano"},
+    {"id": "it_par", "name": "Parmense", "city": "Parma", "shortName": "PAR", "reputation": 64, "budget": 14300000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 155}, "stadiumName": "Stadio Parmense"},
+    {"id": "it_pis", "name": "Pisano", "city": "Pisa", "shortName": "PIS", "reputation": 60, "budget": 12600000, "primary": "#111111", "secondary": "#004A9A", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "mountain", "seed": 156}, "stadiumName": "Stadio Pisano"},
+    {"id": "it_rom", "name": "Romanista", "city": "Roma", "shortName": "ROM", "reputation": 82, "budget": 23500000, "primary": "#8E1F2F", "secondary": "#F0BC42", "shorts": "#8E1F2F", "socks": "#8E1F2F", "pattern": "solid", "crest": {"shape": "shield", "symbol": "mountain", "seed": 157}, "stadiumName": "Stadio Romanista"},
+    {"id": "it_sas", "name": "Sassolense", "city": "Sassuolo", "shortName": "SAS", "reputation": 64, "budget": 14300000, "primary": "#00A752", "secondary": "#111111", "shorts": "#111111", "socks": "#00A752", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 158}, "stadiumName": "Stadio Sassolense"},
+    {"id": "it_tor", "name": "Torinense", "city": "Turim", "shortName": "TOR", "reputation": 70, "budget": 17200000, "primary": "#8A1E03", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#8A1E03", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 159}, "stadiumName": "Stadio Torinense"},
+    {"id": "it_udi", "name": "Udinês", "city": "Udine", "shortName": "UDI", "reputation": 68, "budget": 16200000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 160}, "stadiumName": "Stadio Udinês"}
+  ]
+}

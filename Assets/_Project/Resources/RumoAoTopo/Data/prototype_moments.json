@@ -1,0 +1,215 @@
+{
+  "moments": [
+    {
+      "id": "m01_mano_a_mano",
+      "title": "Mano a mano",
+      "description": "Você escapou da marcação e está cara a cara com o goleiro.",
+      "minute": 12,
+      "penalty": false,
+      "bigChance": true,
+      "hero": {
+        "x": 3,
+        "y": 34
+      },
+      "teammates": [],
+      "defenders": [
+        {
+          "x": 1,
+          "y": 30
+        }
+      ],
+      "keeperSkill": 0.45,
+      "defenderSkill": 0.4
+    },
+    {
+      "id": "m02_entrada_da_area",
+      "title": "Entrada da área",
+      "description": "Bola na entrada da área, dois zagueiros na frente. Chute ou toque para um companheiro livre.",
+      "minute": 26,
+      "penalty": false,
+      "bigChance": false,
+      "hero": {
+        "x": -2,
+        "y": 32
+      },
+      "teammates": [
+        {
+          "x": -14,
+          "y": 41
+        },
+        {
+          "x": 9,
+          "y": 39
+        }
+      ],
+      "defenders": [
+        {
+          "x": -1.5,
+          "y": 36.5
+        },
+        {
+          "x": 2.5,
+          "y": 37.5
+        },
+        {
+          "x": -9,
+          "y": 40
+        }
+      ],
+      "keeperSkill": 0.5,
+      "defenderSkill": 0.5
+    },
+    {
+      "id": "m03_contra_ataque",
+      "title": "Contra-ataque 2 x 1",
+      "description": "Vocês estão em dois contra um zagueiro. Atraia a marcação e decida.",
+      "minute": 38,
+      "penalty": false,
+      "bigChance": true,
+      "hero": {
+        "x": -7,
+        "y": 30
+      },
+      "teammates": [
+        {
+          "x": 7,
+          "y": 31
+        }
+      ],
+      "defenders": [
+        {
+          "x": 0,
+          "y": 37
+        }
+      ],
+      "keeperSkill": 0.5,
+      "defenderSkill": 0.5
+    },
+    {
+      "id": "m04_pela_direita",
+      "title": "Pela direita",
+      "description": "Você está na ponta, sem ângulo. Procure quem chega pelo meio.",
+      "minute": 55,
+      "penalty": false,
+      "bigChance": false,
+      "hero": {
+        "x": 20,
+        "y": 44
+      },
+      "teammates": [
+        {
+          "x": 2,
+          "y": 44
+        },
+        {
+          "x": -6,
+          "y": 38
+        }
+      ],
+      "defenders": [
+        {
+          "x": 4,
+          "y": 47
+        },
+        {
+          "x": -1,
+          "y": 46
+        },
+        {
+          "x": 15,
+          "y": 41
+        }
+      ],
+      "keeperSkill": 0.55,
+      "defenderSkill": 0.5
+    },
+    {
+      "id": "m05_penalti",
+      "title": "Pênalti",
+      "description": "Pênalti a seu favor. O goleiro escolhe um canto antes do chute.",
+      "minute": 71,
+      "penalty": true,
+      "bigChance": true,
+      "hero": {
+        "x": 0,
+        "y": 41.5
+      },
+      "teammates": [],
+      "defenders": [],
+      "keeperSkill": 0.55,
+      "defenderSkill": 0.5
+    },
+    {
+      "id": "m07_falta",
+      "title": "Falta perigosa",
+      "description": "Falta na entrada da área com barreira. Bata por cima ou com curva.",
+      "minute": 63,
+      "penalty": false,
+      "freeKick": true,
+      "bigChance": true,
+      "hero": {
+        "x": -5.1,
+        "y": 30.6
+      },
+      "teammates": [],
+      "defenders": [
+        {
+          "x": -3.5,
+          "y": 40.0
+        },
+        {
+          "x": -2.9,
+          "y": 39.9
+        },
+        {
+          "x": -2.3,
+          "y": 39.75
+        }
+      ],
+      "keeperSkill": 0.55,
+      "defenderSkill": 0.55
+    },
+    {
+      "id": "m06_ultimo_lance",
+      "title": "Último lance",
+      "description": "Acréscimos. Defesa fechada e pouco espaço: paciência e precisão.",
+      "minute": 88,
+      "penalty": false,
+      "bigChance": false,
+      "hero": {
+        "x": -14,
+        "y": 36
+      },
+      "teammates": [
+        {
+          "x": 4,
+          "y": 41
+        },
+        {
+          "x": 12,
+          "y": 34
+        }
+      ],
+      "defenders": [
+        {
+          "x": -10,
+          "y": 39
+        },
+        {
+          "x": 0,
+          "y": 43
+        },
+        {
+          "x": 5,
+          "y": 37
+        },
+        {
+          "x": 9,
+          "y": 45
+        }
+      ],
+      "keeperSkill": 0.6,
+      "defenderSkill": 0.55
+    }
+  ]
+}

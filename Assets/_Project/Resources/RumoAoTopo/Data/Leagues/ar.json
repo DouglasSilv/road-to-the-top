@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": {
+    "id": "ar",
+    "displayName": "Argentina",
+    "nameBankId": "ar",
+    "leagues": [
+      {
+        "id": "ar_1",
+        "displayName": "Liga Profissional Argentina",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 74,
+        "clubIds": [
+          "ar_boc",
+          "ar_riv",
+          "ar_rac",
+          "ar_ind",
+          "ar_slo",
+          "ar_est",
+          "ar_vel",
+          "ar_rce",
+          "ar_nob",
+          "ar_tal",
+          "ar_bel",
+          "ar_lan",
+          "ar_arg",
+          "ar_hur",
+          "ar_god",
+          "ar_dyj",
+          "ar_gim",
+          "ar_ban",
+          "ar_uni",
+          "ar_pla"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "ar_boc", "name": "Boca Juniores", "city": "Buenos Aires", "shortName": "BOC", "reputation": 88, "budget": 6200000, "primary": "#103F79", "secondary": "#F3B229", "shorts": "#103F79", "socks": "#103F79", "pattern": "band", "crest": {"shape": "diamond", "symbol": "wave", "seed": 197}, "stadiumName": "Estadio Boca Juniores"},
+    {"id": "ar_riv", "name": "Ríver Platense", "city": "Buenos Aires", "shortName": "RIV", "reputation": 88, "budget": 6200000, "primary": "#FFFFFF", "secondary": "#E2001A", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "sash", "crest": {"shape": "circle", "symbol": "wave", "seed": 198}, "stadiumName": "Estadio Ríver Platense"},
+    {"id": "ar_rac", "name": "Racinguista", "city": "Avellaneda", "shortName": "RAC", "reputation": 78, "budget": 4900000, "primary": "#6CB4EE", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "wave", "seed": 199}, "stadiumName": "Estadio Racinguista"},
+    {"id": "ar_ind", "name": "Independente", "city": "Avellaneda", "shortName": "IND", "reputation": 74, "budget": 4400000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#0D2C6C", "socks": "#0D2C6C", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 200}, "stadiumName": "Estadio Independente"},
+    {"id": "ar_slo", "name": "São Lourenço de Almagro", "city": "Buenos Aires", "shortName": "SLO", "reputation": 72, "budget": 4100000, "primary": "#003FA0", "secondary": "#E2001A", "shorts": "#003FA0", "socks": "#003FA0", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 201}, "stadiumName": "Estadio São Lourenço de Almagro"},
+    {"id": "ar_est", "name": "Estudantes Platenses", "city": "La Plata", "shortName": "EST", "reputation": 76, "budget": 4600000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#E2001A", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "wave", "seed": 202}, "stadiumName": "Estadio Estudantes Platenses"},
+    {"id": "ar_vel", "name": "Vélez Sarsfieldense", "city": "Buenos Aires", "shortName": "VEL", "reputation": 74, "budget": 4400000, "primary": "#FFFFFF", "secondary": "#003D7D", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "sash", "crest": {"shape": "circle", "symbol": "wave", "seed": 203}, "stadiumName": "Estadio Vélez Sarsfieldense"},
+    {"id": "ar_rce", "name": "Rosário Centralense", "city": "Rosário", "shortName": "RCE", "reputation": 72, "budget": 4100000, "primary": "#004B9B", "secondary": "#FFD100", "shorts": "#004B9B", "socks": "#004B9B", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "wave", "seed": 204}, "stadiumName": "Estadio Rosário Centralense"},
+    {"id": "ar_nob", "name": "Newells Rosarino", "city": "Rosário", "shortName": "NOB", "reputation": 70, "budget": 3900000, "primary": "#111111", "secondary": "#E2001A", "shorts": "#111111", "socks": "#111111", "pattern": "halves", "crest": {"shape": "pennant", "symbol": "wave", "seed": 205}, "stadiumName": "Estadio Newells Rosarino"},
+    {"id": "ar_tal", "name": "Talleres Cordobês", "city": "Córdoba", "shortName": "TAL", "reputation": 74, "budget": 4400000, "primary": "#00245D", "secondary": "#FFFFFF", "shorts": "#00245D", "socks": "#00245D", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 206}, "stadiumName": "Estadio Talleres Cordobês"},
+    {"id": "ar_bel", "name": "Belgranense", "city": "Córdoba", "shortName": "BEL", "reputation": 68, "budget": 3700000, "primary": "#6CB4E4", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#6CB4E4", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 207}, "stadiumName": "Estadio Belgranense"},
+    {"id": "ar_lan", "name": "Lanusense", "city": "Lanús", "shortName": "LAN", "reputation": 70, "budget": 3900000, "primary": "#8A1538", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#8A1538", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 208}, "stadiumName": "Estadio Lanusense"},
+    {"id": "ar_arg", "name": "Argentinos Juniores", "city": "Buenos Aires", "shortName": "ARG", "reputation": 68, "budget": 3700000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#E2001A", "socks": "#E2001A", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 209}, "stadiumName": "Estadio Argentinos Juniores"},
+    {"id": "ar_hur", "name": "Huracanense", "city": "Buenos Aires", "shortName": "HUR", "reputation": 66, "budget": 3500000, "primary": "#FFFFFF", "secondary": "#E2001A", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 210}, "stadiumName": "Estadio Huracanense"},
+    {"id": "ar_god", "name": "Godoy Cruzense", "city": "Mendoza", "shortName": "GOD", "reputation": 64, "budget": 3300000, "primary": "#0047AB", "secondary": "#FFFFFF", "shorts": "#0047AB", "socks": "#0047AB", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 211}, "stadiumName": "Estadio Godoy Cruzense"},
+    {"id": "ar_dyj", "name": "Defensa e Justiça", "city": "Florencio Varela", "shortName": "DYJ", "reputation": 66, "budget": 3500000, "primary": "#FFD100", "secondary": "#009B3A", "shorts": "#009B3A", "socks": "#FFD100", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 212}, "stadiumName": "Estadio Defensa e Justiça"},
+    {"id": "ar_gim", "name": "Ginástica La Plata", "city": "La Plata", "shortName": "GIM", "reputation": 64, "budget": 3300000, "primary": "#FFFFFF", "secondary": "#002D72", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "circle", "symbol": "wave", "seed": 213}, "stadiumName": "Estadio Ginástica La Plata"},
+    {"id": "ar_ban", "name": "Banfieldense", "city": "Banfield", "shortName": "BAN", "reputation": 62, "budget": 3100000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "wave", "seed": 214}, "stadiumName": "Estadio Banfieldense"},
+    {"id": "ar_uni", "name": "Unión Santafesina", "city": "Santa Fé", "shortName": "UNI", "reputation": 64, "budget": 3300000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E2001A", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "wave", "seed": 215}, "stadiumName": "Estadio Unión Santafesina"},
+    {"id": "ar_pla", "name": "Platensense", "city": "Buenos Aires", "shortName": "PLA", "reputation": 62, "budget": 3100000, "primary": "#FFFFFF", "secondary": "#5A3A22", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 216}, "stadiumName": "Estadio Platensense"}
+  ]
+}

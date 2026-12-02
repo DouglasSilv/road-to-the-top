@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "mx",
+    "displayName": "México",
+    "nameBankId": "mx",
+    "leagues": [
+      {
+        "id": "mx_1",
+        "displayName": "Liga Mexicana",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 74,
+        "clubIds": [
+          "mx_ame",
+          "mx_gdl",
+          "mx_caz",
+          "mx_pum",
+          "mx_mty",
+          "mx_tig",
+          "mx_tol",
+          "mx_san",
+          "mx_pac",
+          "mx_leo",
+          "mx_ats",
+          "mx_nec",
+          "mx_pue",
+          "mx_qro",
+          "mx_tij",
+          "mx_maz",
+          "mx_jua",
+          "mx_asl"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "mx_ame", "name": "Americanista", "city": "Cidade do México", "shortName": "AME", "reputation": 86, "budget": 11100000, "primary": "#FFE600", "secondary": "#00205B", "shorts": "#00205B", "socks": "#FFE600", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 309}, "stadiumName": "Estadio Americanista"},
+    {"id": "mx_gdl", "name": "Guadalajarense", "city": "Guadalajara", "shortName": "GDL", "reputation": 84, "budget": 10600000, "primary": "#CD1041", "secondary": "#FFFFFF", "shorts": "#002D72", "socks": "#CD1041", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 310}, "stadiumName": "Estadio Guadalajarense"},
+    {"id": "mx_caz", "name": "Cruz Azulense", "city": "Cidade do México", "shortName": "CAZ", "reputation": 82, "budget": 10100000, "primary": "#0047BB", "secondary": "#FFFFFF", "shorts": "#0047BB", "socks": "#0047BB", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 311}, "stadiumName": "Estadio Cruz Azulense"},
+    {"id": "mx_pum", "name": "Pumas Universitários", "city": "Cidade do México", "shortName": "PUM", "reputation": 78, "budget": 9100000, "primary": "#C1A361", "secondary": "#002855", "shorts": "#002855", "socks": "#C1A361", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 312}, "stadiumName": "Estadio Pumas Universitários"},
+    {"id": "mx_mty", "name": "Monterreiano", "city": "Monterrey", "shortName": "MTY", "reputation": 84, "budget": 10600000, "primary": "#002D72", "secondary": "#FFFFFF", "shorts": "#002D72", "socks": "#002D72", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "mountain", "seed": 313}, "stadiumName": "Estadio Monterreiano"},
+    {"id": "mx_tig", "name": "Tigres Nuevo León", "city": "San Nicolás", "shortName": "TIG", "reputation": 84, "budget": 10600000, "primary": "#FDB927", "secondary": "#0033A0", "shorts": "#FDB927", "socks": "#FDB927", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 314}, "stadiumName": "Estadio Tigres Nuevo León"},
+    {"id": "mx_tol", "name": "Toluquense", "city": "Toluca", "shortName": "TOL", "reputation": 80, "budget": 9600000, "primary": "#D2001E", "secondary": "#FFFFFF", "shorts": "#D2001E", "socks": "#D2001E", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 315}, "stadiumName": "Estadio Toluquense"},
+    {"id": "mx_san", "name": "Santos Lagunense", "city": "Torreón", "shortName": "SAN", "reputation": 70, "budget": 7400000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#00843D", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 316}, "stadiumName": "Estadio Santos Lagunense"},
+    {"id": "mx_pac", "name": "Pachuquense", "city": "Pachuca", "shortName": "PAC", "reputation": 76, "budget": 8700000, "primary": "#003C7D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "mountain", "seed": 317}, "stadiumName": "Estadio Pachuquense"},
+    {"id": "mx_leo", "name": "Leonense", "city": "León", "shortName": "LEO", "reputation": 72, "budget": 7800000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "solid", "crest": {"shape": "shield", "symbol": "mountain", "seed": 318}, "stadiumName": "Estadio Leonense"},
+    {"id": "mx_ats", "name": "Atlas Tapatío", "city": "Guadalajara", "shortName": "ATS", "reputation": 70, "budget": 7400000, "primary": "#E2001A", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "halves", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 319}, "stadiumName": "Estadio Atlas Tapatío"},
+    {"id": "mx_nec", "name": "Necaxense", "city": "Aguascalientes", "shortName": "NEC", "reputation": 66, "budget": 6500000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#E2001A", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 320}, "stadiumName": "Estadio Necaxense"},
+    {"id": "mx_pue", "name": "Poblano FC", "city": "Puebla", "shortName": "PUE", "reputation": 64, "budget": 6100000, "primary": "#FFFFFF", "secondary": "#0047BB", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "sash", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 321}, "stadiumName": "Estadio Poblano FC"},
+    {"id": "mx_qro", "name": "Queretano", "city": "Querétaro", "shortName": "QRO", "reputation": 64, "budget": 6100000, "primary": "#0055A5", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "mountain", "seed": 322}, "stadiumName": "Estadio Queretano"},
+    {"id": "mx_tij", "name": "Tijuanense", "city": "Tijuana", "shortName": "TIJ", "reputation": 66, "budget": 6500000, "primary": "#E2001A", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "mountain", "seed": 323}, "stadiumName": "Estadio Tijuanense"},
+    {"id": "mx_maz", "name": "Mazatleco", "city": "Mazatlán", "shortName": "MAZ", "reputation": 60, "budget": 5400000, "primary": "#5B2C83", "secondary": "#FFFFFF", "shorts": "#5B2C83", "socks": "#5B2C83", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 324}, "stadiumName": "Estadio Mazatleco"},
+    {"id": "mx_jua", "name": "Juarense", "city": "Ciudad Juárez", "shortName": "JUA", "reputation": 62, "budget": 5800000, "primary": "#E30613", "secondary": "#00843D", "shorts": "#E30613", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 325}, "stadiumName": "Estadio Juarense"},
+    {"id": "mx_asl", "name": "San Luisense", "city": "San Luis Potosí", "shortName": "ASL", "reputation": 62, "budget": 5800000, "primary": "#E2001A", "secondary": "#002D72", "shorts": "#002D72", "socks": "#E2001A", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 326}, "stadiumName": "Estadio San Luisense"}
+  ]
+}

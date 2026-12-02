@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "sa",
+    "displayName": "Arábia Saudita",
+    "nameBankId": "sa",
+    "leagues": [
+      {
+        "id": "sa_1",
+        "displayName": "Liga Profissional Saudita",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 74,
+        "clubIds": [
+          "sa_hil",
+          "sa_nas",
+          "sa_itt",
+          "sa_ahl",
+          "sa_qad",
+          "sa_ett",
+          "sa_sha",
+          "sa_taa",
+          "sa_fat",
+          "sa_kha",
+          "sa_fay",
+          "sa_riy",
+          "sa_dam",
+          "sa_kho",
+          "sa_okh",
+          "sa_haz",
+          "sa_naj",
+          "sa_neo"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "sa_hil", "name": "Al-Hilalense", "city": "Riad", "shortName": "HIL", "reputation": 88, "budget": 31000000, "primary": "#0050A0", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0050A0", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 291}, "stadiumName": "Estádio Al-Hilalense"},
+    {"id": "sa_nas", "name": "Al-Nassrense", "city": "Riad", "shortName": "NAS", "reputation": 88, "budget": 31000000, "primary": "#FFD700", "secondary": "#003DA5", "shorts": "#003DA5", "socks": "#FFD700", "pattern": "solid", "crest": {"shape": "shield", "symbol": "mountain", "seed": 292}, "stadiumName": "Estádio Al-Nassrense"},
+    {"id": "sa_itt", "name": "Al-Ittihadense", "city": "Jidá", "shortName": "ITT", "reputation": 86, "budget": 29600000, "primary": "#FFD100", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 293}, "stadiumName": "Estádio Al-Ittihadense"},
+    {"id": "sa_ahl", "name": "Al-Ahlense", "city": "Jidá", "shortName": "AHL", "reputation": 84, "budget": 28200000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 294}, "stadiumName": "Estádio Al-Ahlense"},
+    {"id": "sa_qad", "name": "Al-Qadsiense", "city": "Khobar", "shortName": "QAD", "reputation": 76, "budget": 23100000, "primary": "#D2001E", "secondary": "#FFD100", "shorts": "#FFFFFF", "socks": "#D2001E", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 295}, "stadiumName": "Estádio Al-Qadsiense"},
+    {"id": "sa_ett", "name": "Al-Ettifaquense", "city": "Dammam", "shortName": "ETT", "reputation": 72, "budget": 20700000, "primary": "#00843D", "secondary": "#D2001E", "shorts": "#00843D", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "mountain", "seed": 296}, "stadiumName": "Estádio Al-Ettifaquense"},
+    {"id": "sa_sha", "name": "Al-Shababense", "city": "Riad", "shortName": "SHA", "reputation": 72, "budget": 20700000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "shield", "symbol": "mountain", "seed": 297}, "stadiumName": "Estádio Al-Shababense"},
+    {"id": "sa_taa", "name": "Al-Taawounense", "city": "Buraidá", "shortName": "TAA", "reputation": 70, "budget": 19600000, "primary": "#FFD100", "secondary": "#005BAC", "shorts": "#005BAC", "socks": "#FFD100", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 298}, "stadiumName": "Estádio Al-Taawounense"},
+    {"id": "sa_fat", "name": "Al-Fatehense", "city": "Hofuf", "shortName": "FAT", "reputation": 66, "budget": 17400000, "primary": "#0057B8", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0057B8", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 299}, "stadiumName": "Estádio Al-Fatehense"},
+    {"id": "sa_kha", "name": "Al-Khaleejense", "city": "Saihat", "shortName": "KHA", "reputation": 64, "budget": 16400000, "primary": "#00843D", "secondary": "#FFD100", "shorts": "#00843D", "socks": "#00843D", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 300}, "stadiumName": "Estádio Al-Khaleejense"},
+    {"id": "sa_fay", "name": "Al-Fayhense", "city": "Majma'ah", "shortName": "FAY", "reputation": 64, "budget": 16400000, "primary": "#F37021", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#F37021", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 301}, "stadiumName": "Estádio Al-Fayhense"},
+    {"id": "sa_riy", "name": "Al-Riyadense", "city": "Riad", "shortName": "RIY", "reputation": 62, "budget": 15400000, "primary": "#005BAC", "secondary": "#D2001E", "shorts": "#005BAC", "socks": "#005BAC", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "mountain", "seed": 302}, "stadiumName": "Estádio Al-Riyadense"},
+    {"id": "sa_dam", "name": "Damaquense", "city": "Khamis Mushait", "shortName": "DAM", "reputation": 62, "budget": 15400000, "primary": "#C8102E", "secondary": "#FFD100", "shorts": "#C8102E", "socks": "#C8102E", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 303}, "stadiumName": "Estádio Damaquense"},
+    {"id": "sa_kho", "name": "Al-Kholoodense", "city": "Ar Rass", "shortName": "KHO", "reputation": 60, "budget": 14400000, "primary": "#111111", "secondary": "#FFD100", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "mountain", "seed": 304}, "stadiumName": "Estádio Al-Kholoodense"},
+    {"id": "sa_okh", "name": "Al-Okhdoodense", "city": "Najran", "shortName": "OKH", "reputation": 60, "budget": 14400000, "primary": "#0D80BF", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0D80BF", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "mountain", "seed": 305}, "stadiumName": "Estádio Al-Okhdoodense"},
+    {"id": "sa_haz", "name": "Al-Hazemense", "city": "Ar Rass", "shortName": "HAZ", "reputation": 60, "budget": 14400000, "primary": "#002B5C", "secondary": "#FFD100", "shorts": "#002B5C", "socks": "#002B5C", "pattern": "solid", "crest": {"shape": "circle", "symbol": "mountain", "seed": 306}, "stadiumName": "Estádio Al-Hazemense"},
+    {"id": "sa_naj", "name": "Al-Najmense", "city": "Unaizah", "shortName": "NAJ", "reputation": 58, "budget": 13500000, "primary": "#5B2C83", "secondary": "#FFFFFF", "shorts": "#5B2C83", "socks": "#5B2C83", "pattern": "solid", "crest": {"shape": "shield", "symbol": "mountain", "seed": 307}, "stadiumName": "Estádio Al-Najmense"},
+    {"id": "sa_neo", "name": "Neomense", "city": "Neom", "shortName": "NEO", "reputation": 62, "budget": 15400000, "primary": "#00A3AD", "secondary": "#111111", "shorts": "#111111", "socks": "#00A3AD", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "mountain", "seed": 308}, "stadiumName": "Estádio Neomense"}
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "version": 2,
+  "country": {
+    "id": "br",
+    "displayName": "Brasil",
+    "nameBankId": "br",
+    "leagues": [
+      {
+        "id": "br_1",
+        "displayName": "Série Ouro",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 4,
+        "reputation": 78,
+        "clubIds": [
+          "br_fla", "br_pal", "br_cor", "br_sao", "br_san",
+          "br_flu", "br_vas", "br_bot", "br_cam", "br_cru",
+          "br_gre", "br_int", "br_bah", "br_vit", "br_for",
+          "br_cea", "br_cap", "br_spt", "br_rbb", "br_juv"
+        ]
+      },
+      {
+        "id": "br_2",
+        "displayName": "Série Prata",
+        "tier": 2,
+        "promotionSlots": 4,
+        "relegationSlots": 0,
+        "reputation": 55,
+        "clubIds": [
+          "br_cfc", "br_goi", "br_cui", "br_pon", "br_gua",
+          "br_ame", "br_ava", "br_fig", "br_cha", "br_cri",
+          "br_pay", "br_rem", "br_nau", "br_scr", "br_crb",
+          "br_csa", "br_vil", "br_acg", "br_lon", "br_ope"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    { "id": "br_fla", "name": "Flamenco RJ", "city": "Rio de Janeiro", "shortName": "FLA", "reputation": 88, "budget": 15500000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#111111", "pattern": "hoops", "crest": { "shape": "shield", "symbol": "star", "seed": 1 }, "stadiumName": "Arena Rubro-Negra" },
+    { "id": "br_pal", "name": "Palmeirense SP", "city": "São Paulo", "shortName": "PAL", "reputation": 87, "budget": 15100000, "primary": "#00603A", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00603A", "pattern": "solid", "crest": { "shape": "circle", "symbol": "crown", "seed": 2 }, "stadiumName": "Arena Alviverde" },
+    { "id": "br_cor", "name": "Corintianos SP", "city": "São Paulo", "shortName": "COR", "reputation": 84, "budget": 14100000, "primary": "#F5F5F5", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": { "shape": "shield", "symbol": "chevron", "seed": 3 }, "stadiumName": "Arena da Zona Leste" },
+    { "id": "br_sao", "name": "São Paulo AC", "city": "São Paulo", "shortName": "SAO", "reputation": 82, "budget": 13400000, "primary": "#FFFFFF", "secondary": "#D0101E", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": { "shape": "shield", "symbol": "star", "seed": 4 }, "stadiumName": "Estádio Tricolor Paulista" },
+    { "id": "br_san", "name": "Santista FC", "city": "Santos", "shortName": "SAN", "reputation": 75, "budget": 11200000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": { "shape": "roundsquare", "symbol": "wave", "seed": 5 }, "stadiumName": "Estádio da Vila" },
+    { "id": "br_flu", "name": "Flumineiro RJ", "city": "Rio de Janeiro", "shortName": "FLU", "reputation": 78, "budget": 12200000, "primary": "#7A1E3A", "secondary": "#00613A", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "stripes", "crest": { "shape": "shield", "symbol": "crown", "seed": 6 }, "stadiumName": "Estádio Tricolor Carioca" },
+    { "id": "br_vas", "name": "Vascaíno RJ", "city": "Rio de Janeiro", "shortName": "VAS", "reputation": 74, "budget": 10900000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "sash", "crest": { "shape": "shield", "symbol": "wave", "seed": 7 }, "stadiumName": "Estádio da Colina" },
+    { "id": "br_bot", "name": "Botafuego RJ", "city": "Rio de Janeiro", "shortName": "BOT", "reputation": 80, "budget": 12800000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": { "shape": "diamond", "symbol": "star", "seed": 8 }, "stadiumName": "Estádio Alvinegro Carioca" },
+    { "id": "br_cam", "name": "Atlético das Minas", "city": "Belo Horizonte", "shortName": "CAM", "reputation": 81, "budget": 13100000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": { "shape": "shield", "symbol": "mountain", "seed": 9 }, "stadiumName": "Arena Alvinegra Mineira" },
+    { "id": "br_cru", "name": "Cruzeirense MG", "city": "Belo Horizonte", "shortName": "CRU", "reputation": 77, "budget": 11900000, "primary": "#1E3C96", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": { "shape": "circle", "symbol": "star", "seed": 10 }, "stadiumName": "Estádio Celeste" },
+    { "id": "br_gre", "name": "Gremista RS", "city": "Porto Alegre", "shortName": "GRE", "reputation": 79, "budget": 12500000, "primary": "#0D80BF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": { "shape": "shield", "symbol": "ball", "seed": 11 }, "stadiumName": "Arena Tricolor Gaúcha" },
+    { "id": "br_int", "name": "Inter Gaúcho", "city": "Porto Alegre", "shortName": "INT", "reputation": 79, "budget": 12500000, "primary": "#D4111E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#D4111E", "pattern": "solid", "crest": { "shape": "circle", "symbol": "chevron", "seed": 12 }, "stadiumName": "Estádio Beira-Lago" },
+    { "id": "br_bah", "name": "Bahiano EC", "city": "Salvador", "shortName": "BAH", "reputation": 72, "budget": 10400000, "primary": "#FFFFFF", "secondary": "#1E4FA0", "shorts": "#1E4FA0", "socks": "#FFFFFF", "pattern": "band", "crest": { "shape": "shield", "symbol": "star", "seed": 13 }, "stadiumName": "Arena Tricolor Baiana" },
+    { "id": "br_vit", "name": "Vitorioso BA", "city": "Salvador", "shortName": "VIT", "reputation": 62, "budget": 7700000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#C8102E", "pattern": "stripes", "crest": { "shape": "pennant", "symbol": "crown", "seed": 14 }, "stadiumName": "Estádio Rubro-Negro Baiano" },
+    { "id": "br_for", "name": "Fortalezense EC", "city": "Fortaleza", "shortName": "FOR", "reputation": 70, "budget": 9800000, "primary": "#D4111E", "secondary": "#1E3C96", "shorts": "#FFFFFF", "socks": "#1E3C96", "pattern": "hoops", "crest": { "shape": "shield", "symbol": "wave", "seed": 15 }, "stadiumName": "Arena do Pici" },
+    { "id": "br_cea", "name": "Cearense SC", "city": "Fortaleza", "shortName": "CEA", "reputation": 64, "budget": 8200000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": { "shape": "roundsquare", "symbol": "star", "seed": 16 }, "stadiumName": "Estádio do Vovô" },
+    { "id": "br_cap", "name": "Athletic Paranaense", "city": "Curitiba", "shortName": "CAP", "reputation": 73, "budget": 10700000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": { "shape": "diamond", "symbol": "chevron", "seed": 17 }, "stadiumName": "Arena da Baixada" },
+    { "id": "br_spt", "name": "Sport Recifense", "city": "Recife", "shortName": "SPT", "reputation": 63, "budget": 7900000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "hoops", "crest": { "shape": "shield", "symbol": "ball", "seed": 18 }, "stadiumName": "Estádio da Ilha" },
+    { "id": "br_rbb", "name": "Bragantinense SP", "city": "Bragança Paulista", "shortName": "RBB", "reputation": 68, "budget": 9200000, "primary": "#FFFFFF", "secondary": "#D0101E", "shorts": "#D0101E", "socks": "#FFFFFF", "pattern": "solid", "crest": { "shape": "roundsquare", "symbol": "chevron", "seed": 19 }, "stadiumName": "Estádio de Bragança" },
+    { "id": "br_juv", "name": "Juventino RS", "city": "Caxias do Sul", "shortName": "JUV", "reputation": 60, "budget": 7200000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "stripes", "crest": { "shape": "pennant", "symbol": "mountain", "seed": 20 }, "stadiumName": "Estádio da Serra" },
+
+    { "id": "br_cfc", "name": "Curitibano FBC", "city": "Curitiba", "shortName": "CFC", "reputation": 60, "budget": 3600000, "primary": "#FFFFFF", "secondary": "#00543C", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "band", "crest": { "shape": "diamond", "symbol": "star", "seed": 21 }, "stadiumName": "Estádio Alviverde Paranaense" },
+    { "id": "br_goi", "name": "Goiano EC", "city": "Goiânia", "shortName": "GOI", "reputation": 58, "budget": 3400000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "solid", "crest": { "shape": "circle", "symbol": "mountain", "seed": 22 }, "stadiumName": "Estádio da Serrinha" },
+    { "id": "br_cui", "name": "Cuiabano EC", "city": "Cuiabá", "shortName": "CUI", "reputation": 56, "budget": 3100000, "primary": "#F2C230", "secondary": "#00843D", "shorts": "#00843D", "socks": "#F2C230", "pattern": "halves", "crest": { "shape": "shield", "symbol": "wave", "seed": 23 }, "stadiumName": "Arena Pantanal" },
+    { "id": "br_pon", "name": "Ponte Negra AA", "city": "Campinas", "shortName": "PON", "reputation": 55, "budget": 3000000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "sash", "crest": { "shape": "pennant", "symbol": "star", "seed": 24 }, "stadiumName": "Estádio Alvinegro Campineiro" },
+    { "id": "br_gua", "name": "Guaranense FC", "city": "Campinas", "shortName": "GUA", "reputation": 53, "budget": 2800000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": { "shape": "shield", "symbol": "crown", "seed": 25 }, "stadiumName": "Estádio Brinco de Prata" },
+    { "id": "br_ame", "name": "América das Minas", "city": "Belo Horizonte", "shortName": "AME", "reputation": 57, "budget": 3200000, "primary": "#00843D", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "stripes", "crest": { "shape": "circle", "symbol": "chevron", "seed": 26 }, "stadiumName": "Arena Coelho" },
+    { "id": "br_ava", "name": "Avaiano FC", "city": "Florianópolis", "shortName": "AVA", "reputation": 55, "budget": 3000000, "primary": "#1E4FA0", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#1E4FA0", "pattern": "stripes", "crest": { "shape": "shield", "symbol": "wave", "seed": 27 }, "stadiumName": "Arena da Ilha" },
+    { "id": "br_fig", "name": "Figueirão FC", "city": "Florianópolis", "shortName": "FIG", "reputation": 50, "budget": 2500000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": { "shape": "roundsquare", "symbol": "mountain", "seed": 28 }, "stadiumName": "Estádio do Estreito" },
+    { "id": "br_cha", "name": "Chapecó AF", "city": "Chapecó", "shortName": "CHA", "reputation": 54, "budget": 2900000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": { "shape": "circle", "symbol": "star", "seed": 29 }, "stadiumName": "Arena do Oeste" },
+    { "id": "br_cri", "name": "Criciumense EC", "city": "Criciúma", "shortName": "CRI", "reputation": 54, "budget": 2900000, "primary": "#F2C230", "secondary": "#111111", "shorts": "#111111", "socks": "#F2C230", "pattern": "stripes", "crest": { "shape": "diamond", "symbol": "mountain", "seed": 30 }, "stadiumName": "Estádio do Carvão" },
+    { "id": "br_pay", "name": "Paysando SC", "city": "Belém", "shortName": "PAY", "reputation": 52, "budget": 2700000, "primary": "#6CB4E4", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#6CB4E4", "pattern": "stripes", "crest": { "shape": "shield", "symbol": "star", "seed": 31 }, "stadiumName": "Estádio da Curuzu" },
+    { "id": "br_rem", "name": "Remadores PA", "city": "Belém", "shortName": "REM", "reputation": 52, "budget": 2700000, "primary": "#13235B", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#13235B", "pattern": "solid", "crest": { "shape": "circle", "symbol": "wave", "seed": 32 }, "stadiumName": "Estádio Azulino" },
+    { "id": "br_nau", "name": "Náutica PE", "city": "Recife", "shortName": "NAU", "reputation": 51, "budget": 2600000, "primary": "#C8102E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#C8102E", "pattern": "stripes", "crest": { "shape": "pennant", "symbol": "chevron", "seed": 33 }, "stadiumName": "Estádio dos Aflitos" },
+    { "id": "br_scr", "name": "Santa Cruzense PE", "city": "Recife", "shortName": "SCR", "reputation": 50, "budget": 2500000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#C8102E", "pattern": "hoops", "crest": { "shape": "shield", "symbol": "crown", "seed": 34 }, "stadiumName": "Estádio Tricolor Pernambucano" },
+    { "id": "br_crb", "name": "Clube Regatas Alagoano", "city": "Maceió", "shortName": "CRB", "reputation": 52, "budget": 2700000, "primary": "#C8102E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#C8102E", "pattern": "stripes", "crest": { "shape": "circle", "symbol": "ball", "seed": 35 }, "stadiumName": "Estádio da Pajuçara" },
+    { "id": "br_csa", "name": "Centro Sportivo Alagoense", "city": "Maceió", "shortName": "CSA", "reputation": 50, "budget": 2500000, "primary": "#1E4FA0", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#1E4FA0", "pattern": "stripes", "crest": { "shape": "diamond", "symbol": "wave", "seed": 36 }, "stadiumName": "Estádio do Mutange" },
+    { "id": "br_vil", "name": "Vila Novense GO", "city": "Goiânia", "shortName": "VIL", "reputation": 51, "budget": 2600000, "primary": "#D4111E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#D4111E", "pattern": "solid", "crest": { "shape": "shield", "symbol": "chevron", "seed": 37 }, "stadiumName": "Estádio do Tigre" },
+    { "id": "br_acg", "name": "Atlético Goiano", "city": "Goiânia", "shortName": "ACG", "reputation": 55, "budget": 3000000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#111111", "socks": "#C8102E", "pattern": "stripes", "crest": { "shape": "roundsquare", "symbol": "crown", "seed": 38 }, "stadiumName": "Estádio do Dragão" },
+    { "id": "br_lon", "name": "Londrinense EC", "city": "Londrina", "shortName": "LON", "reputation": 49, "budget": 2400000, "primary": "#6CB4E4", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#6CB4E4", "pattern": "solid", "crest": { "shape": "circle", "symbol": "mountain", "seed": 39 }, "stadiumName": "Estádio do Café" },
+    { "id": "br_ope", "name": "Operário PG", "city": "Ponta Grossa", "shortName": "OPE", "reputation": 50, "budget": 2500000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": { "shape": "pennant", "symbol": "star", "seed": 40 }, "stadiumName": "Estádio Germano" }
+  ]
+}

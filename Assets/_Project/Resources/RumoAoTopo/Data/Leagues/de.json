@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "de",
+    "displayName": "Alemanha",
+    "nameBankId": "de",
+    "leagues": [
+      {
+        "id": "de_1",
+        "displayName": "Liga Federal Alemã",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 88,
+        "clubIds": [
+          "de_fca",
+          "de_fcu",
+          "de_svw",
+          "de_bvb",
+          "de_sge",
+          "de_scf",
+          "de_hsv",
+          "de_fch",
+          "de_tsg",
+          "de_koe",
+          "de_rbl",
+          "de_b04",
+          "de_m05",
+          "de_bmg",
+          "de_fcb",
+          "de_stp",
+          "de_vfb",
+          "de_wob"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "de_fca", "name": "Augsburguense", "city": "Augsburgo", "shortName": "FCA", "reputation": 66, "budget": 15200000, "primary": "#FFFFFF", "secondary": "#BA3733", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "circle", "symbol": "wave", "seed": 161}, "stadiumName": "Augsburguense Arena"},
+    {"id": "de_fcu", "name": "União Berlinense", "city": "Berlim", "shortName": "FCU", "reputation": 70, "budget": 17200000, "primary": "#EB1923", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#EB1923", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 162}, "stadiumName": "União Berlinense Arena"},
+    {"id": "de_svw", "name": "Werder Bremense", "city": "Bremen", "shortName": "SVW", "reputation": 70, "budget": 17200000, "primary": "#1D9053", "secondary": "#FFFFFF", "shorts": "#1D9053", "socks": "#1D9053", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 163}, "stadiumName": "Werder Bremense Arena"},
+    {"id": "de_bvb", "name": "Borússia Dortmundense", "city": "Dortmund", "shortName": "BVB", "reputation": 88, "budget": 27100000, "primary": "#FDE100", "secondary": "#111111", "shorts": "#111111", "socks": "#FDE100", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 164}, "stadiumName": "Borússia Dortmundense Arena"},
+    {"id": "de_sge", "name": "Eintracht Frankfurtense", "city": "Frankfurt", "shortName": "SGE", "reputation": 80, "budget": 22400000, "primary": "#111111", "secondary": "#E1000F", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 165}, "stadiumName": "Eintracht Frankfurtense Arena"},
+    {"id": "de_scf", "name": "Friburguense", "city": "Friburgo", "shortName": "SCF", "reputation": 74, "budget": 19200000, "primary": "#E2001A", "secondary": "#111111", "shorts": "#111111", "socks": "#E2001A", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 166}, "stadiumName": "Friburguense Arena"},
+    {"id": "de_hsv", "name": "Hamburguense", "city": "Hamburgo", "shortName": "HSV", "reputation": 70, "budget": 17200000, "primary": "#FFFFFF", "secondary": "#DA291C", "shorts": "#DA291C", "socks": "#DA291C", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 167}, "stadiumName": "Hamburguense Arena"},
+    {"id": "de_fch", "name": "Heidenheimense", "city": "Heidenheim", "shortName": "FCH", "reputation": 62, "budget": 13500000, "primary": "#E30613", "secondary": "#003B79", "shorts": "#003B79", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 168}, "stadiumName": "Heidenheimense Arena"},
+    {"id": "de_tsg", "name": "Hoffenheimense", "city": "Sinsheim", "shortName": "TSG", "reputation": 72, "budget": 18100000, "primary": "#1961B5", "secondary": "#FFFFFF", "shorts": "#1961B5", "socks": "#1961B5", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 169}, "stadiumName": "Hoffenheimense Arena"},
+    {"id": "de_koe", "name": "Colônia FC", "city": "Colônia", "shortName": "KOE", "reputation": 68, "budget": 16200000, "primary": "#FFFFFF", "secondary": "#ED1C24", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 170}, "stadiumName": "Colônia FC Arena"},
+    {"id": "de_rbl", "name": "Leipziguense", "city": "Leipzig", "shortName": "RBL", "reputation": 84, "budget": 24700000, "primary": "#FFFFFF", "secondary": "#DD0741", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 171}, "stadiumName": "Leipziguense Arena"},
+    {"id": "de_b04", "name": "Leverkusense 04", "city": "Leverkusen", "shortName": "B04", "reputation": 88, "budget": 27100000, "primary": "#E32221", "secondary": "#111111", "shorts": "#111111", "socks": "#E32221", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 172}, "stadiumName": "Leverkusense 04 Arena"},
+    {"id": "de_m05", "name": "Mainzense 05", "city": "Mainz", "shortName": "M05", "reputation": 68, "budget": 16200000, "primary": "#C3141E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#C3141E", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 173}, "stadiumName": "Mainzense 05 Arena"},
+    {"id": "de_bmg", "name": "Borússia Gladbachense", "city": "Mönchengladbach", "shortName": "BMG", "reputation": 76, "budget": 20200000, "primary": "#FFFFFF", "secondary": "#1A9F3D", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 174}, "stadiumName": "Borússia Gladbachense Arena"},
+    {"id": "de_fcb", "name": "Bávaro de Munique", "city": "Munique", "shortName": "FCB", "reputation": 95, "budget": 31600000, "primary": "#DC052D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#DC052D", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 175}, "stadiumName": "Bávaro de Munique Arena"},
+    {"id": "de_stp", "name": "São Pauli", "city": "Hamburgo", "shortName": "STP", "reputation": 64, "budget": 14300000, "primary": "#6A4B3A", "secondary": "#FFFFFF", "shorts": "#6A4B3A", "socks": "#6A4B3A", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 176}, "stadiumName": "São Pauli Arena"},
+    {"id": "de_vfb", "name": "Stuttgartense", "city": "Stuttgart", "shortName": "VFB", "reputation": 80, "budget": 22400000, "primary": "#FFFFFF", "secondary": "#E32219", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "shield", "symbol": "wave", "seed": 177}, "stadiumName": "Stuttgartense Arena"},
+    {"id": "de_wob", "name": "Wolfsburguense", "city": "Wolfsburg", "shortName": "WOB", "reputation": 74, "budget": 19200000, "primary": "#65B32E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#65B32E", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 178}, "stadiumName": "Wolfsburguense Arena"}
+  ]
+}

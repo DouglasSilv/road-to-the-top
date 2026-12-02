@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": {
+    "id": "en",
+    "displayName": "Inglaterra",
+    "nameBankId": "en",
+    "leagues": [
+      {
+        "id": "en_1",
+        "displayName": "Premier Liga Inglesa",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 92,
+        "clubIds": [
+          "en_ars",
+          "en_avl",
+          "en_bou",
+          "en_bre",
+          "en_bha",
+          "en_bur",
+          "en_che",
+          "en_cry",
+          "en_eve",
+          "en_ful",
+          "en_lee",
+          "en_liv",
+          "en_mci",
+          "en_mun",
+          "en_new",
+          "en_nfo",
+          "en_sun",
+          "en_tot",
+          "en_whu",
+          "en_wol"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "en_ars", "name": "Arsenalo", "city": "Londres", "shortName": "ARS", "reputation": 90, "budget": 48600000, "primary": "#DB0007", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 101}, "stadiumName": "Arsenalo Stadium"},
+    {"id": "en_avl", "name": "Aston Vila", "city": "Birmingham", "shortName": "AVL", "reputation": 80, "budget": 38400000, "primary": "#670E36", "secondary": "#95BFE5", "shorts": "#FFFFFF", "socks": "#95BFE5", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 102}, "stadiumName": "Aston Vila Stadium"},
+    {"id": "en_bou", "name": "Bornemouth AFC", "city": "Bournemouth", "shortName": "BOU", "reputation": 72, "budget": 31100000, "primary": "#DA291C", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "wave", "seed": 103}, "stadiumName": "Bornemouth AFC Stadium"},
+    {"id": "en_bre", "name": "Brentfordia", "city": "Londres", "shortName": "BRE", "reputation": 72, "budget": 31100000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#E30613", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 104}, "stadiumName": "Brentfordia Stadium"},
+    {"id": "en_bha", "name": "Brightonia", "city": "Brighton", "shortName": "BHA", "reputation": 74, "budget": 32900000, "primary": "#0057B8", "secondary": "#FFFFFF", "shorts": "#0057B8", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "wave", "seed": 105}, "stadiumName": "Brightonia Stadium"},
+    {"id": "en_bur", "name": "Burnlei", "city": "Burnley", "shortName": "BUR", "reputation": 66, "budget": 26100000, "primary": "#6C1D45", "secondary": "#99D6EA", "shorts": "#FFFFFF", "socks": "#6C1D45", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 106}, "stadiumName": "Burnlei Stadium"},
+    {"id": "en_che", "name": "Chelsy", "city": "Londres", "shortName": "CHE", "reputation": 87, "budget": 45400000, "primary": "#034694", "secondary": "#FFFFFF", "shorts": "#034694", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 107}, "stadiumName": "Chelsy Stadium"},
+    {"id": "en_cry", "name": "Crystal Palácio", "city": "Londres", "shortName": "CRY", "reputation": 73, "budget": 32000000, "primary": "#1B458F", "secondary": "#C4122E", "shorts": "#1B458F", "socks": "#1B458F", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "wave", "seed": 108}, "stadiumName": "Crystal Palácio Stadium"},
+    {"id": "en_eve", "name": "Evertonianos", "city": "Liverpool", "shortName": "EVE", "reputation": 74, "budget": 32900000, "primary": "#003399", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 109}, "stadiumName": "Evertonianos Stadium"},
+    {"id": "en_ful", "name": "Fulhamers", "city": "Londres", "shortName": "FUL", "reputation": 72, "budget": 31100000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 110}, "stadiumName": "Fulhamers Stadium"},
+    {"id": "en_lee", "name": "Leeds Unido", "city": "Leeds", "shortName": "LEE", "reputation": 72, "budget": 31100000, "primary": "#FFFFFF", "secondary": "#1D428A", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 111}, "stadiumName": "Leeds Unido Stadium"},
+    {"id": "en_liv", "name": "Liverpul", "city": "Liverpool", "shortName": "LIV", "reputation": 92, "budget": 50800000, "primary": "#C8102E", "secondary": "#F6EB61", "shorts": "#C8102E", "socks": "#C8102E", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 112}, "stadiumName": "Liverpul Stadium"},
+    {"id": "en_mci", "name": "Manchester Celeste", "city": "Manchester", "shortName": "MCI", "reputation": 92, "budget": 50800000, "primary": "#6CABDD", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#6CABDD", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 113}, "stadiumName": "Manchester Celeste Stadium"},
+    {"id": "en_mun", "name": "Manchester Vermelho", "city": "Manchester", "shortName": "MUN", "reputation": 88, "budget": 46500000, "primary": "#DA291C", "secondary": "#111111", "shorts": "#FFFFFF", "socks": "#111111", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 114}, "stadiumName": "Manchester Vermelho Stadium"},
+    {"id": "en_new", "name": "Newcastel", "city": "Newcastle", "shortName": "NEW", "reputation": 82, "budget": 40300000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "wave", "seed": 115}, "stadiumName": "Newcastel Stadium"},
+    {"id": "en_nfo", "name": "Nottingham Florestal", "city": "Nottingham", "shortName": "NFO", "reputation": 74, "budget": 32900000, "primary": "#DD0000", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#DD0000", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 116}, "stadiumName": "Nottingham Florestal Stadium"},
+    {"id": "en_sun", "name": "Sunderlandia", "city": "Sunderland", "shortName": "SUN", "reputation": 66, "budget": 26100000, "primary": "#EB172B", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#EB172B", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "wave", "seed": 117}, "stadiumName": "Sunderlandia Stadium"},
+    {"id": "en_tot", "name": "Tottenhão", "city": "Londres", "shortName": "TOT", "reputation": 84, "budget": 42300000, "primary": "#FFFFFF", "secondary": "#132257", "shorts": "#132257", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 118}, "stadiumName": "Tottenhão Stadium"},
+    {"id": "en_whu", "name": "West Hamers", "city": "Londres", "shortName": "WHU", "reputation": 76, "budget": 34700000, "primary": "#7A263A", "secondary": "#1BB1E7", "shorts": "#FFFFFF", "socks": "#7A263A", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 119}, "stadiumName": "West Hamers Stadium"},
+    {"id": "en_wol", "name": "Wolverton", "city": "Wolverhampton", "shortName": "WOL", "reputation": 72, "budget": 31100000, "primary": "#FDB913", "secondary": "#111111", "shorts": "#111111", "socks": "#FDB913", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 120}, "stadiumName": "Wolverton Stadium"}
+  ]
+}

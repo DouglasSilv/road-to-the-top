@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": {
+    "id": "us",
+    "displayName": "Estados Unidos",
+    "nameBankId": "us",
+    "leagues": [
+      {
+        "id": "us_1",
+        "displayName": "Liga Maior Americana",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 72,
+        "clubIds": [
+          "us_lag",
+          "us_laf",
+          "us_mia",
+          "us_sea",
+          "us_atl",
+          "us_nyc",
+          "us_nyr",
+          "us_clb",
+          "us_cin",
+          "us_phi",
+          "us_por",
+          "us_orl",
+          "us_nsh",
+          "us_atx",
+          "us_skc",
+          "us_hou",
+          "us_dal",
+          "us_chi",
+          "us_clt",
+          "us_min"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "us_lag", "name": "Los Angeles Galáxia", "city": "Los Angeles", "shortName": "LAG", "reputation": 80, "budget": 16000000, "primary": "#FFFFFF", "secondary": "#00245D", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "circle", "symbol": "ball", "seed": 271}, "stadiumName": "Los Angeles Galáxia Park"},
+    {"id": "us_laf", "name": "Los Angeles Futebol", "city": "Los Angeles", "shortName": "LAF", "reputation": 82, "budget": 16800000, "primary": "#111111", "secondary": "#C39E6D", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 272}, "stadiumName": "Los Angeles Futebol Park"},
+    {"id": "us_mia", "name": "Inter Miamense", "city": "Miami", "shortName": "MIA", "reputation": 86, "budget": 18500000, "primary": "#F7B5CD", "secondary": "#111111", "shorts": "#111111", "socks": "#F7B5CD", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 273}, "stadiumName": "Inter Miamense Park"},
+    {"id": "us_sea", "name": "Seattle Sonoros", "city": "Seattle", "shortName": "SEA", "reputation": 78, "budget": 15200000, "primary": "#5D9741", "secondary": "#005595", "shorts": "#005595", "socks": "#5D9741", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 274}, "stadiumName": "Seattle Sonoros Park"},
+    {"id": "us_atl", "name": "Atlanta Unida", "city": "Atlanta", "shortName": "ATL", "reputation": 78, "budget": 15200000, "primary": "#80000A", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 275}, "stadiumName": "Atlanta Unida Park"},
+    {"id": "us_nyc", "name": "Nova York City", "city": "Nova York", "shortName": "NYC", "reputation": 76, "budget": 14400000, "primary": "#6CACE4", "secondary": "#041E42", "shorts": "#FFFFFF", "socks": "#6CACE4", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 276}, "stadiumName": "Nova York City Park"},
+    {"id": "us_nyr", "name": "Nova York Vermelhos", "city": "Harrison", "shortName": "NYR", "reputation": 74, "budget": 13700000, "primary": "#FFFFFF", "secondary": "#ED1E36", "shorts": "#ED1E36", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 277}, "stadiumName": "Nova York Vermelhos Park"},
+    {"id": "us_clb", "name": "Columbus Tripulação", "city": "Columbus", "shortName": "CLB", "reputation": 76, "budget": 14400000, "primary": "#FEDD00", "secondary": "#111111", "shorts": "#111111", "socks": "#FEDD00", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 278}, "stadiumName": "Columbus Tripulação Park"},
+    {"id": "us_cin", "name": "Cincinnatense", "city": "Cincinnati", "shortName": "CIN", "reputation": 76, "budget": 14400000, "primary": "#F05323", "secondary": "#263B80", "shorts": "#263B80", "socks": "#F05323", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 279}, "stadiumName": "Cincinnatense Park"},
+    {"id": "us_phi", "name": "Filadélfia Unida", "city": "Filadélfia", "shortName": "PHI", "reputation": 76, "budget": 14400000, "primary": "#071B2C", "secondary": "#B19B69", "shorts": "#071B2C", "socks": "#071B2C", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 280}, "stadiumName": "Filadélfia Unida Park"},
+    {"id": "us_por", "name": "Portland Lenhadores", "city": "Portland", "shortName": "POR", "reputation": 74, "budget": 13700000, "primary": "#004812", "secondary": "#D69A00", "shorts": "#004812", "socks": "#004812", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 281}, "stadiumName": "Portland Lenhadores Park"},
+    {"id": "us_orl", "name": "Orlando Cidade", "city": "Orlando", "shortName": "ORL", "reputation": 74, "budget": 13700000, "primary": "#633492", "secondary": "#FFFFFF", "shorts": "#633492", "socks": "#633492", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 282}, "stadiumName": "Orlando Cidade Park"},
+    {"id": "us_nsh", "name": "Nashvillense", "city": "Nashville", "shortName": "NSH", "reputation": 70, "budget": 12200000, "primary": "#ECE83A", "secondary": "#1F1646", "shorts": "#1F1646", "socks": "#ECE83A", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 283}, "stadiumName": "Nashvillense Park"},
+    {"id": "us_atx", "name": "Austinense FC", "city": "Austin", "shortName": "ATX", "reputation": 70, "budget": 12200000, "primary": "#00B140", "secondary": "#111111", "shorts": "#111111", "socks": "#00B140", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 284}, "stadiumName": "Austinense FC Park"},
+    {"id": "us_skc", "name": "Sporting Kansas", "city": "Kansas City", "shortName": "SKC", "reputation": 70, "budget": 12200000, "primary": "#93B1D7", "secondary": "#002F65", "shorts": "#93B1D7", "socks": "#93B1D7", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 285}, "stadiumName": "Sporting Kansas Park"},
+    {"id": "us_hou", "name": "Houston Dínamo", "city": "Houston", "shortName": "HOU", "reputation": 68, "budget": 11600000, "primary": "#FF6B00", "secondary": "#101820", "shorts": "#FF6B00", "socks": "#FF6B00", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 286}, "stadiumName": "Houston Dínamo Park"},
+    {"id": "us_dal", "name": "Dallasense FC", "city": "Dallas", "shortName": "DAL", "reputation": 68, "budget": 11600000, "primary": "#E81F3E", "secondary": "#2A4076", "shorts": "#2A4076", "socks": "#E81F3E", "pattern": "hoops", "crest": {"shape": "shield", "symbol": "ball", "seed": 287}, "stadiumName": "Dallasense FC Park"},
+    {"id": "us_chi", "name": "Chicago Fogo", "city": "Chicago", "shortName": "CHI", "reputation": 66, "budget": 10900000, "primary": "#FF0000", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#FF0000", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 288}, "stadiumName": "Chicago Fogo Park"},
+    {"id": "us_clt", "name": "Charlottense FC", "city": "Charlotte", "shortName": "CLT", "reputation": 68, "budget": 11600000, "primary": "#1A85C8", "secondary": "#111111", "shorts": "#111111", "socks": "#1A85C8", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 289}, "stadiumName": "Charlottense FC Park"},
+    {"id": "us_min", "name": "Minnesota Unida", "city": "Saint Paul", "shortName": "MIN", "reputation": 68, "budget": 11600000, "primary": "#585958", "secondary": "#8CD2F4", "shorts": "#585958", "socks": "#585958", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 290}, "stadiumName": "Minnesota Unida Park"}
+  ]
+}

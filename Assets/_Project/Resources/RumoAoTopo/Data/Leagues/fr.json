@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "fr",
+    "displayName": "França",
+    "nameBankId": "fr",
+    "leagues": [
+      {
+        "id": "fr_1",
+        "displayName": "Liga Um Francesa",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 84,
+        "clubIds": [
+          "fr_ang",
+          "fr_aux",
+          "fr_bre",
+          "fr_hac",
+          "fr_rcl",
+          "fr_lil",
+          "fr_lor",
+          "fr_lyo",
+          "fr_mar",
+          "fr_met",
+          "fr_mon",
+          "fr_nan",
+          "fr_nic",
+          "fr_psg",
+          "fr_pfc",
+          "fr_ren",
+          "fr_str",
+          "fr_tfc"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "fr_ang", "name": "Angevino SCO", "city": "Angers", "shortName": "ANG", "reputation": 60, "budget": 10800000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "wave", "seed": 179}, "stadiumName": "Stade Angevino SCO"},
+    {"id": "fr_aux", "name": "Auxerrense", "city": "Auxerre", "shortName": "AUX", "reputation": 62, "budget": 11500000, "primary": "#FFFFFF", "secondary": "#0E3C7C", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 180}, "stadiumName": "Stade Auxerrense"},
+    {"id": "fr_bre", "name": "Brestês", "city": "Brest", "shortName": "BRE", "reputation": 66, "budget": 13100000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E2001A", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 181}, "stadiumName": "Stade Brestês"},
+    {"id": "fr_hac", "name": "Havrês", "city": "Le Havre", "shortName": "HAC", "reputation": 60, "budget": 10800000, "primary": "#8DB8E6", "secondary": "#00205B", "shorts": "#00205B", "socks": "#8DB8E6", "pattern": "halves", "crest": {"shape": "circle", "symbol": "wave", "seed": 182}, "stadiumName": "Stade Havrês"},
+    {"id": "fr_rcl", "name": "Lensense", "city": "Lens", "shortName": "RCL", "reputation": 76, "budget": 17300000, "primary": "#FFE500", "secondary": "#E2001A", "shorts": "#111111", "socks": "#FFE500", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "wave", "seed": 183}, "stadiumName": "Stade Lensense"},
+    {"id": "fr_lil", "name": "Lillês", "city": "Lille", "shortName": "LIL", "reputation": 78, "budget": 18300000, "primary": "#E01E13", "secondary": "#20325F", "shorts": "#20325F", "socks": "#E01E13", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 184}, "stadiumName": "Stade Lillês"},
+    {"id": "fr_lor", "name": "Lorientês", "city": "Lorient", "shortName": "LOR", "reputation": 60, "budget": 10800000, "primary": "#F58113", "secondary": "#111111", "shorts": "#111111", "socks": "#F58113", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 185}, "stadiumName": "Stade Lorientês"},
+    {"id": "fr_lyo", "name": "Lionês", "city": "Lyon", "shortName": "LYO", "reputation": 80, "budget": 19200000, "primary": "#FFFFFF", "secondary": "#DA001A", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "diamond", "symbol": "wave", "seed": 186}, "stadiumName": "Stade Lionês"},
+    {"id": "fr_mar", "name": "Olímpico Marselhês", "city": "Marselha", "shortName": "MAR", "reputation": 84, "budget": 21200000, "primary": "#FFFFFF", "secondary": "#2FAEE0", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "circle", "symbol": "wave", "seed": 187}, "stadiumName": "Stade Olímpico Marselhês"},
+    {"id": "fr_met", "name": "Metzense", "city": "Metz", "shortName": "MET", "reputation": 60, "budget": 10800000, "primary": "#6E0F12", "secondary": "#FFFFFF", "shorts": "#6E0F12", "socks": "#6E0F12", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 188}, "stadiumName": "Stade Metzense"},
+    {"id": "fr_mon", "name": "Monegasco", "city": "Mônaco", "shortName": "MON", "reputation": 82, "budget": 20200000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E2001A", "pattern": "halves", "crest": {"shape": "pennant", "symbol": "wave", "seed": 189}, "stadiumName": "Stade Monegasco"},
+    {"id": "fr_nan", "name": "Nantês", "city": "Nantes", "shortName": "NAN", "reputation": 68, "budget": 13900000, "primary": "#FCD405", "secondary": "#00843D", "shorts": "#00843D", "socks": "#FCD405", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 190}, "stadiumName": "Stade Nantês"},
+    {"id": "fr_nic", "name": "Niceense", "city": "Nice", "shortName": "NIC", "reputation": 74, "budget": 16400000, "primary": "#C8102E", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "wave", "seed": 191}, "stadiumName": "Stade Niceense"},
+    {"id": "fr_psg", "name": "Paris Saint-Germano", "city": "Paris", "shortName": "PSG", "reputation": 94, "budget": 26500000, "primary": "#004170", "secondary": "#DA291C", "shorts": "#004170", "socks": "#004170", "pattern": "band", "crest": {"shape": "circle", "symbol": "wave", "seed": 192}, "stadiumName": "Stade Paris Saint-Germano"},
+    {"id": "fr_pfc", "name": "Parisiense FC", "city": "Paris", "shortName": "PFC", "reputation": 64, "budget": 12300000, "primary": "#002D62", "secondary": "#FFFFFF", "shorts": "#002D62", "socks": "#002D62", "pattern": "solid", "crest": {"shape": "shield", "symbol": "wave", "seed": 193}, "stadiumName": "Stade Parisiense FC"},
+    {"id": "fr_ren", "name": "Rennês", "city": "Rennes", "shortName": "REN", "reputation": 76, "budget": 17300000, "primary": "#E13327", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "wave", "seed": 194}, "stadiumName": "Stade Rennês"},
+    {"id": "fr_str", "name": "Estrasburguense", "city": "Estrasburgo", "shortName": "STR", "reputation": 74, "budget": 16400000, "primary": "#009FE3", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#009FE3", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "wave", "seed": 195}, "stadiumName": "Stade Estrasburguense"},
+    {"id": "fr_tfc", "name": "Toulousano", "city": "Toulouse", "shortName": "TFC", "reputation": 68, "budget": 13900000, "primary": "#5B2C83", "secondary": "#FFFFFF", "shorts": "#5B2C83", "socks": "#5B2C83", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "wave", "seed": 196}, "stadiumName": "Stade Toulousano"}
+  ]
+}

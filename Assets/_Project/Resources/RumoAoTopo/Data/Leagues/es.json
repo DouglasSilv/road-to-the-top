@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "country": {
+    "id": "es",
+    "displayName": "Espanha",
+    "nameBankId": "es",
+    "leagues": [
+      {
+        "id": "es_1",
+        "displayName": "Liga Primera Española",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 90,
+        "clubIds": [
+          "es_ala",
+          "es_ath",
+          "es_atm",
+          "es_bar",
+          "es_cel",
+          "es_elc",
+          "es_esp",
+          "es_get",
+          "es_gir",
+          "es_lev",
+          "es_mll",
+          "es_osa",
+          "es_ray",
+          "es_bet",
+          "es_rma",
+          "es_ovi",
+          "es_rso",
+          "es_sev",
+          "es_val",
+          "es_vil"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "es_ala", "name": "Alavense", "city": "Vitoria-Gasteiz", "shortName": "ALA", "reputation": 66, "budget": 17400000, "primary": "#0761AF", "secondary": "#FFFFFF", "shorts": "#0761AF", "socks": "#0761AF", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "ball", "seed": 121}, "stadiumName": "Estadio Alavense"},
+    {"id": "es_ath", "name": "Athletic Bilbaíno", "city": "Bilbao", "shortName": "ATH", "reputation": 80, "budget": 25600000, "primary": "#EE2523", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 122}, "stadiumName": "Estadio Athletic Bilbaíno"},
+    {"id": "es_atm", "name": "Atlético Madrilenho", "city": "Madri", "shortName": "ATM", "reputation": 88, "budget": 31000000, "primary": "#CB3524", "secondary": "#FFFFFF", "shorts": "#272E61", "socks": "#CB3524", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 123}, "stadiumName": "Estadio Atlético Madrilenho"},
+    {"id": "es_bar", "name": "Barcelonês", "city": "Barcelona", "shortName": "BAR", "reputation": 93, "budget": 34600000, "primary": "#A50044", "secondary": "#004D98", "shorts": "#004D98", "socks": "#A50044", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 124}, "stadiumName": "Estadio Barcelonês"},
+    {"id": "es_cel", "name": "Céltico Vigo", "city": "Vigo", "shortName": "CEL", "reputation": 70, "budget": 19600000, "primary": "#8AC3EE", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#8AC3EE", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 125}, "stadiumName": "Estadio Céltico Vigo"},
+    {"id": "es_elc", "name": "Elchense", "city": "Elche", "shortName": "ELC", "reputation": 62, "budget": 15400000, "primary": "#FFFFFF", "secondary": "#05642C", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "circle", "symbol": "ball", "seed": 126}, "stadiumName": "Estadio Elchense"},
+    {"id": "es_esp", "name": "Espanyolense", "city": "Barcelona", "shortName": "ESP", "reputation": 66, "budget": 17400000, "primary": "#007FC8", "secondary": "#FFFFFF", "shorts": "#007FC8", "socks": "#007FC8", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 127}, "stadiumName": "Estadio Espanyolense"},
+    {"id": "es_get", "name": "Getafense", "city": "Getafe", "shortName": "GET", "reputation": 66, "budget": 17400000, "primary": "#005999", "secondary": "#FFFFFF", "shorts": "#005999", "socks": "#005999", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 128}, "stadiumName": "Estadio Getafense"},
+    {"id": "es_gir", "name": "Gironês", "city": "Girona", "shortName": "GIR", "reputation": 72, "budget": 20700000, "primary": "#CD2534", "secondary": "#FFFFFF", "shorts": "#CD2534", "socks": "#CD2534", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 129}, "stadiumName": "Estadio Gironês"},
+    {"id": "es_lev", "name": "Levantino", "city": "Valência", "shortName": "LEV", "reputation": 62, "budget": 15400000, "primary": "#B0003A", "secondary": "#004B93", "shorts": "#004B93", "socks": "#004B93", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 130}, "stadiumName": "Estadio Levantino"},
+    {"id": "es_mll", "name": "Maiorquino", "city": "Palma", "shortName": "MLL", "reputation": 68, "budget": 18500000, "primary": "#E20613", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 131}, "stadiumName": "Estadio Maiorquino"},
+    {"id": "es_osa", "name": "Osasunense", "city": "Pamplona", "shortName": "OSA", "reputation": 68, "budget": 18500000, "primary": "#D91A21", "secondary": "#0A346F", "shorts": "#0A346F", "socks": "#D91A21", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 132}, "stadiumName": "Estadio Osasunense"},
+    {"id": "es_ray", "name": "Raio Vallecano", "city": "Madri", "shortName": "RAY", "reputation": 66, "budget": 17400000, "primary": "#FFFFFF", "secondary": "#E53027", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "sash", "crest": {"shape": "pennant", "symbol": "ball", "seed": 133}, "stadiumName": "Estadio Raio Vallecano"},
+    {"id": "es_bet", "name": "Bético Sevilha", "city": "Sevilha", "shortName": "BET", "reputation": 78, "budget": 24300000, "primary": "#00954C", "secondary": "#FFFFFF", "shorts": "#00954C", "socks": "#00954C", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 134}, "stadiumName": "Estadio Bético Sevilha"},
+    {"id": "es_rma", "name": "Real Madrilenho", "city": "Madri", "shortName": "RMA", "reputation": 95, "budget": 36100000, "primary": "#FFFFFF", "secondary": "#FEBE10", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 135}, "stadiumName": "Estadio Real Madrilenho"},
+    {"id": "es_ovi", "name": "Real Oviedense", "city": "Oviedo", "shortName": "OVI", "reputation": 60, "budget": 14400000, "primary": "#0047AB", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0047AB", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 136}, "stadiumName": "Estadio Real Oviedense"},
+    {"id": "es_rso", "name": "Real Sociedade", "city": "San Sebastián", "shortName": "RSO", "reputation": 76, "budget": 23100000, "primary": "#0067B1", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0067B1", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 137}, "stadiumName": "Estadio Real Sociedade"},
+    {"id": "es_sev", "name": "Sevilhano", "city": "Sevilha", "shortName": "SEV", "reputation": 78, "budget": 24300000, "primary": "#FFFFFF", "secondary": "#D80027", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 138}, "stadiumName": "Estadio Sevilhano"},
+    {"id": "es_val", "name": "Valenciano", "city": "Valência", "shortName": "VAL", "reputation": 74, "budget": 21900000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 139}, "stadiumName": "Estadio Valenciano"},
+    {"id": "es_vil", "name": "Vila-real", "city": "Vila-real", "shortName": "VIL", "reputation": 80, "budget": 25600000, "primary": "#FFE114", "secondary": "#005187", "shorts": "#FFE114", "socks": "#FFE114", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 140}, "stadiumName": "Estadio Vila-real"}
+  ]
+}

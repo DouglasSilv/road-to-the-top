@@ -1,0 +1,18 @@
+{
+    "name": "RumoAoTopo.Editor",
+    "rootNamespace": "RumoAoTopo.EditorTools",
+    "references": [
+        "RumoAoTopo.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "pt",
+    "displayName": "Portugal",
+    "nameBankId": "pt",
+    "leagues": [
+      {
+        "id": "pt_1",
+        "displayName": "Liga Portuguesa",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 80,
+        "clubIds": [
+          "pt_ben",
+          "pt_fcp",
+          "pt_scp",
+          "pt_scb",
+          "pt_vsc",
+          "pt_fam",
+          "pt_gil",
+          "pt_mor",
+          "pt_rav",
+          "pt_est",
+          "pt_aro",
+          "pt_cpi",
+          "pt_scl",
+          "pt_nac",
+          "pt_eam",
+          "pt_avs",
+          "pt_ton",
+          "pt_alv"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "pt_ben", "name": "Benfiquista", "city": "Lisboa", "shortName": "BEN", "reputation": 88, "budget": 11600000, "primary": "#E83030", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E83030", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 217}, "stadiumName": "Estádio Benfiquista"},
+    {"id": "pt_fcp", "name": "Portista", "city": "Porto", "shortName": "FCP", "reputation": 87, "budget": 11400000, "primary": "#00428C", "secondary": "#FFFFFF", "shorts": "#00428C", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "ball", "seed": 218}, "stadiumName": "Estádio Portista"},
+    {"id": "pt_scp", "name": "Sportinguista", "city": "Lisboa", "shortName": "SCP", "reputation": 87, "budget": 11400000, "primary": "#008057", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#008057", "pattern": "hoops", "crest": {"shape": "shield", "symbol": "ball", "seed": 219}, "stadiumName": "Estádio Sportinguista"},
+    {"id": "pt_scb", "name": "Bracarense", "city": "Braga", "shortName": "SCB", "reputation": 78, "budget": 9100000, "primary": "#DA1E2E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#DA1E2E", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 220}, "stadiumName": "Estádio Bracarense"},
+    {"id": "pt_vsc", "name": "Vitória Vimaranense", "city": "Guimarães", "shortName": "VSC", "reputation": 72, "budget": 7800000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 221}, "stadiumName": "Estádio Vitória Vimaranense"},
+    {"id": "pt_fam", "name": "Famalicense", "city": "Vila Nova de Famalicão", "shortName": "FAM", "reputation": 66, "budget": 6500000, "primary": "#0A2C5E", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0A2C5E", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 222}, "stadiumName": "Estádio Famalicense"},
+    {"id": "pt_gil", "name": "Gil Vicentino", "city": "Barcelos", "shortName": "GIL", "reputation": 62, "budget": 5800000, "primary": "#D71920", "secondary": "#0A2F6C", "shorts": "#0A2F6C", "socks": "#D71920", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 223}, "stadiumName": "Estádio Gil Vicentino"},
+    {"id": "pt_mor", "name": "Moreirense", "city": "Moreira de Cónegos", "shortName": "MOR", "reputation": 62, "budget": 5800000, "primary": "#00A651", "secondary": "#FFFFFF", "shorts": "#00A651", "socks": "#00A651", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 224}, "stadiumName": "Estádio Moreirense"},
+    {"id": "pt_rav", "name": "Rio Avense", "city": "Vila do Conde", "shortName": "RAV", "reputation": 64, "budget": 6100000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 225}, "stadiumName": "Estádio Rio Avense"},
+    {"id": "pt_est", "name": "Estorilense", "city": "Estoril", "shortName": "EST", "reputation": 64, "budget": 6100000, "primary": "#FFD700", "secondary": "#002F6C", "shorts": "#002F6C", "socks": "#FFD700", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 226}, "stadiumName": "Estádio Estorilense"},
+    {"id": "pt_aro", "name": "Arouquense", "city": "Arouca", "shortName": "ARO", "reputation": 62, "budget": 5800000, "primary": "#FFD400", "secondary": "#0A2C5E", "shorts": "#0A2C5E", "socks": "#FFD400", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 227}, "stadiumName": "Estádio Arouquense"},
+    {"id": "pt_cpi", "name": "Casa Piense", "city": "Lisboa", "shortName": "CPI", "reputation": 60, "budget": 5400000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 228}, "stadiumName": "Estádio Casa Piense"},
+    {"id": "pt_scl", "name": "Santa Clarense", "city": "Ponta Delgada", "shortName": "SCL", "reputation": 64, "budget": 6100000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 229}, "stadiumName": "Estádio Santa Clarense"},
+    {"id": "pt_nac", "name": "Nacional da Madeira", "city": "Funchal", "shortName": "NAC", "reputation": 60, "budget": 5400000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 230}, "stadiumName": "Estádio Nacional da Madeira"},
+    {"id": "pt_eam", "name": "Estrela Amadorense", "city": "Amadora", "shortName": "EAM", "reputation": 60, "budget": 5400000, "primary": "#E2001A", "secondary": "#00843D", "shorts": "#FFFFFF", "socks": "#E2001A", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 231}, "stadiumName": "Estádio Estrela Amadorense"},
+    {"id": "pt_avs", "name": "AVS Futebol", "city": "Vila das Aves", "shortName": "AVS", "reputation": 58, "budget": 5000000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#E30613", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 232}, "stadiumName": "Estádio AVS Futebol"},
+    {"id": "pt_ton", "name": "Tondelense", "city": "Tondela", "shortName": "TON", "reputation": 60, "budget": 5400000, "primary": "#00843D", "secondary": "#FFD100", "shorts": "#00843D", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "ball", "seed": 233}, "stadiumName": "Estádio Tondelense"},
+    {"id": "pt_alv", "name": "Alverquense", "city": "Alverca", "shortName": "ALV", "reputation": 58, "budget": 5000000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E2001A", "pattern": "solid", "crest": {"shape": "shield", "symbol": "ball", "seed": 234}, "stadiumName": "Estádio Alverquense"}
+  ]
+}

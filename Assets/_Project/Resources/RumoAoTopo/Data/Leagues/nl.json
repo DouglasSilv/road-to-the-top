@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "nl",
+    "displayName": "Holanda",
+    "nameBankId": "nl",
+    "leagues": [
+      {
+        "id": "nl_1",
+        "displayName": "Liga Holandesa de Honra",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 78,
+        "clubIds": [
+          "nl_aja",
+          "nl_psv",
+          "nl_fey",
+          "nl_aza",
+          "nl_twe",
+          "nl_utr",
+          "nl_hee",
+          "nl_gro",
+          "nl_nec",
+          "nl_spa",
+          "nl_gae",
+          "nl_for",
+          "nl_pec",
+          "nl_her",
+          "nl_exc",
+          "nl_nac",
+          "nl_tel",
+          "nl_vol"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "nl_aja", "name": "Ajaxiano Amsterdã", "city": "Amsterdã", "shortName": "AJA", "reputation": 86, "budget": 11100000, "primary": "#FFFFFF", "secondary": "#D2122E", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "band", "crest": {"shape": "shield", "symbol": "ball", "seed": 235}, "stadiumName": "Ajaxiano Amsterdã Stadion"},
+    {"id": "nl_psv", "name": "PSV Eindhovense", "city": "Eindhoven", "shortName": "PSV", "reputation": 86, "budget": 11100000, "primary": "#ED1C24", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 236}, "stadiumName": "PSV Eindhovense Stadion"},
+    {"id": "nl_fey", "name": "Feyenoordense", "city": "Roterdã", "shortName": "FEY", "reputation": 84, "budget": 10600000, "primary": "#E5001C", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#111111", "pattern": "halves", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 237}, "stadiumName": "Feyenoordense Stadion"},
+    {"id": "nl_aza", "name": "AZ Alkmaarense", "city": "Alkmaar", "shortName": "AZA", "reputation": 78, "budget": 9100000, "primary": "#DB0021", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#DB0021", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 238}, "stadiumName": "AZ Alkmaarense Stadion"},
+    {"id": "nl_twe", "name": "Twentense", "city": "Enschede", "shortName": "TWE", "reputation": 74, "budget": 8200000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 239}, "stadiumName": "Twentense Stadion"},
+    {"id": "nl_utr", "name": "Utrechtense", "city": "Utrecht", "shortName": "UTR", "reputation": 72, "budget": 7800000, "primary": "#D8282F", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#D8282F", "pattern": "halves", "crest": {"shape": "shield", "symbol": "ball", "seed": 240}, "stadiumName": "Utrechtense Stadion"},
+    {"id": "nl_hee", "name": "Heerenveense", "city": "Heerenveen", "shortName": "HEE", "reputation": 68, "budget": 6900000, "primary": "#0057A8", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#0057A8", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 241}, "stadiumName": "Heerenveense Stadion"},
+    {"id": "nl_gro", "name": "Groninguense", "city": "Groningen", "shortName": "GRO", "reputation": 68, "budget": 6900000, "primary": "#00A84F", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00A84F", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 242}, "stadiumName": "Groninguense Stadion"},
+    {"id": "nl_nec", "name": "NEC Nijmeguense", "city": "Nijmegen", "shortName": "NEC", "reputation": 68, "budget": 6900000, "primary": "#E30613", "secondary": "#00843D", "shorts": "#111111", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 243}, "stadiumName": "NEC Nijmeguense Stadion"},
+    {"id": "nl_spa", "name": "Sparta Roterdã", "city": "Roterdã", "shortName": "SPA", "reputation": 64, "budget": 6100000, "primary": "#E2001A", "secondary": "#FFFFFF", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "stripes", "crest": {"shape": "circle", "symbol": "ball", "seed": 244}, "stadiumName": "Sparta Roterdã Stadion"},
+    {"id": "nl_gae", "name": "Go Ahead Deventer", "city": "Deventer", "shortName": "GAE", "reputation": 64, "budget": 6100000, "primary": "#D2001E", "secondary": "#FFD300", "shorts": "#D2001E", "socks": "#D2001E", "pattern": "halves", "crest": {"shape": "shield", "symbol": "ball", "seed": 245}, "stadiumName": "Go Ahead Deventer Stadion"},
+    {"id": "nl_for", "name": "Fortuna Sittardense", "city": "Sittard", "shortName": "FOR", "reputation": 62, "budget": 5800000, "primary": "#FFE600", "secondary": "#00843D", "shorts": "#00843D", "socks": "#FFE600", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 246}, "stadiumName": "Fortuna Sittardense Stadion"},
+    {"id": "nl_pec", "name": "PEC Zwollense", "city": "Zwolle", "shortName": "PEC", "reputation": 62, "budget": 5800000, "primary": "#00A0E3", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00A0E3", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 247}, "stadiumName": "PEC Zwollense Stadion"},
+    {"id": "nl_her", "name": "Heraclense", "city": "Almelo", "shortName": "HER", "reputation": 60, "budget": 5400000, "primary": "#111111", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#111111", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 248}, "stadiumName": "Heraclense Stadion"},
+    {"id": "nl_exc", "name": "Excelsiorense", "city": "Roterdã", "shortName": "EXC", "reputation": 60, "budget": 5400000, "primary": "#111111", "secondary": "#E2001A", "shorts": "#111111", "socks": "#111111", "pattern": "halves", "crest": {"shape": "circle", "symbol": "ball", "seed": 249}, "stadiumName": "Excelsiorense Stadion"},
+    {"id": "nl_nac", "name": "NAC Bredense", "city": "Breda", "shortName": "NAC", "reputation": 62, "budget": 5800000, "primary": "#FFDA00", "secondary": "#111111", "shorts": "#111111", "socks": "#FFDA00", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 250}, "stadiumName": "NAC Bredense Stadion"},
+    {"id": "nl_tel", "name": "Telstarense", "city": "Velsen", "shortName": "TEL", "reputation": 58, "budget": 5000000, "primary": "#FFFFFF", "secondary": "#E2001A", "shorts": "#FFFFFF", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 251}, "stadiumName": "Telstarense Stadion"},
+    {"id": "nl_vol", "name": "Volendamense", "city": "Volendam", "shortName": "VOL", "reputation": 58, "budget": 5000000, "primary": "#F37021", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#F37021", "pattern": "solid", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 252}, "stadiumName": "Volendamense Stadion"}
+  ]
+}

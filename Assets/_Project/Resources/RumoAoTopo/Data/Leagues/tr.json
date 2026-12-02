@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "country": {
+    "id": "tr",
+    "displayName": "Turquia",
+    "nameBankId": "tr",
+    "leagues": [
+      {
+        "id": "tr_1",
+        "displayName": "Super Liga Turca",
+        "tier": 1,
+        "promotionSlots": 0,
+        "relegationSlots": 3,
+        "reputation": 76,
+        "clubIds": [
+          "tr_gal",
+          "tr_fen",
+          "tr_bes",
+          "tr_tra",
+          "tr_bas",
+          "tr_goz",
+          "tr_sam",
+          "tr_kas",
+          "tr_riz",
+          "tr_ant",
+          "tr_kon",
+          "tr_ala",
+          "tr_kay",
+          "tr_gaz",
+          "tr_eyu",
+          "tr_gen",
+          "tr_koc",
+          "tr_kar"
+        ]
+      }
+    ]
+  },
+  "clubs": [
+    {"id": "tr_gal", "name": "Galatasarayense", "city": "Istambul", "shortName": "GAL", "reputation": 86, "budget": 11100000, "primary": "#FDB912", "secondary": "#A90432", "shorts": "#A90432", "socks": "#A90432", "pattern": "halves", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 253}, "stadiumName": "Galatasarayense Stadyumu"},
+    {"id": "tr_fen", "name": "Fenerbahçense", "city": "Istambul", "shortName": "FEN", "reputation": 85, "budget": 10800000, "primary": "#FFED00", "secondary": "#002D72", "shorts": "#FFFFFF", "socks": "#002D72", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 254}, "stadiumName": "Fenerbahçense Stadyumu"},
+    {"id": "tr_bes", "name": "Beşiktaşense", "city": "Istambul", "shortName": "BES", "reputation": 82, "budget": 10100000, "primary": "#FFFFFF", "secondary": "#111111", "shorts": "#111111", "socks": "#FFFFFF", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 255}, "stadiumName": "Beşiktaşense Stadyumu"},
+    {"id": "tr_tra", "name": "Trabzonense", "city": "Trebizonda", "shortName": "TRA", "reputation": 76, "budget": 8700000, "primary": "#7A1E3B", "secondary": "#6CB4EE", "shorts": "#7A1E3B", "socks": "#6CB4EE", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 256}, "stadiumName": "Trabzonense Stadyumu"},
+    {"id": "tr_bas", "name": "Başakşehirense", "city": "Istambul", "shortName": "BAS", "reputation": 70, "budget": 7400000, "primary": "#F37021", "secondary": "#0B1E40", "shorts": "#0B1E40", "socks": "#F37021", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 257}, "stadiumName": "Başakşehirense Stadyumu"},
+    {"id": "tr_goz", "name": "Göztepense", "city": "Esmirna", "shortName": "GOZ", "reputation": 66, "budget": 6500000, "primary": "#FFD100", "secondary": "#E30613", "shorts": "#E30613", "socks": "#FFD100", "pattern": "halves", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 258}, "stadiumName": "Göztepense Stadyumu"},
+    {"id": "tr_sam", "name": "Samsunense", "city": "Samsun", "shortName": "SAM", "reputation": 66, "budget": 6500000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E30613", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 259}, "stadiumName": "Samsunense Stadyumu"},
+    {"id": "tr_kas", "name": "Kasımpaşense", "city": "Istambul", "shortName": "KAS", "reputation": 62, "budget": 5800000, "primary": "#002B5C", "secondary": "#FFFFFF", "shorts": "#002B5C", "socks": "#002B5C", "pattern": "solid", "crest": {"shape": "circle", "symbol": "ball", "seed": 260}, "stadiumName": "Kasımpaşense Stadyumu"},
+    {"id": "tr_riz", "name": "Rizense", "city": "Rize", "shortName": "RIZ", "reputation": 62, "budget": 5800000, "primary": "#00843D", "secondary": "#005BAC", "shorts": "#00843D", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 261}, "stadiumName": "Rizense Stadyumu"},
+    {"id": "tr_ant", "name": "Antalyense", "city": "Antália", "shortName": "ANT", "reputation": 62, "budget": 5800000, "primary": "#E30613", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#E30613", "pattern": "stripes", "crest": {"shape": "pennant", "symbol": "ball", "seed": 262}, "stadiumName": "Antalyense Stadyumu"},
+    {"id": "tr_kon", "name": "Konyense", "city": "Cônia", "shortName": "KON", "reputation": 62, "budget": 5800000, "primary": "#00843D", "secondary": "#FFFFFF", "shorts": "#FFFFFF", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 263}, "stadiumName": "Konyense Stadyumu"},
+    {"id": "tr_ala", "name": "Alanyense", "city": "Alânia", "shortName": "ALA", "reputation": 62, "budget": 5800000, "primary": "#F58220", "secondary": "#00843D", "shorts": "#00843D", "socks": "#F58220", "pattern": "solid", "crest": {"shape": "diamond", "symbol": "ball", "seed": 264}, "stadiumName": "Alanyense Stadyumu"},
+    {"id": "tr_kay", "name": "Kayserense", "city": "Kayseri", "shortName": "KAY", "reputation": 60, "budget": 5400000, "primary": "#E30613", "secondary": "#FFD100", "shorts": "#FFD100", "socks": "#E30613", "pattern": "halves", "crest": {"shape": "circle", "symbol": "ball", "seed": 265}, "stadiumName": "Kayserense Stadyumu"},
+    {"id": "tr_gaz", "name": "Gaziantepense", "city": "Gaziantep", "shortName": "GAZ", "reputation": 60, "budget": 5400000, "primary": "#E30613", "secondary": "#111111", "shorts": "#111111", "socks": "#E30613", "pattern": "stripes", "crest": {"shape": "shield", "symbol": "ball", "seed": 266}, "stadiumName": "Gaziantepense Stadyumu"},
+    {"id": "tr_eyu", "name": "Eyüpense", "city": "Istambul", "shortName": "EYU", "reputation": 62, "budget": 5800000, "primary": "#5B2C83", "secondary": "#FFD100", "shorts": "#5B2C83", "socks": "#FFD100", "pattern": "solid", "crest": {"shape": "pennant", "symbol": "ball", "seed": 267}, "stadiumName": "Eyüpense Stadyumu"},
+    {"id": "tr_gen", "name": "Gençler Ancara", "city": "Ancara", "shortName": "GEN", "reputation": 60, "budget": 5400000, "primary": "#E30613", "secondary": "#111111", "shorts": "#111111", "socks": "#E30613", "pattern": "halves", "crest": {"shape": "roundsquare", "symbol": "ball", "seed": 268}, "stadiumName": "Gençler Ancara Stadyumu"},
+    {"id": "tr_koc", "name": "Kocaelense", "city": "Kocaeli", "shortName": "KOC", "reputation": 60, "budget": 5400000, "primary": "#00843D", "secondary": "#111111", "shorts": "#111111", "socks": "#00843D", "pattern": "stripes", "crest": {"shape": "diamond", "symbol": "ball", "seed": 269}, "stadiumName": "Kocaelense Stadyumu"},
+    {"id": "tr_kar", "name": "Karagümrükense", "city": "Istambul", "shortName": "KAR", "reputation": 60, "budget": 5400000, "primary": "#E30613", "secondary": "#111111", "shorts": "#111111", "socks": "#111111", "pattern": "hoops", "crest": {"shape": "circle", "symbol": "ball", "seed": 270}, "stadiumName": "Karagümrükense Stadyumu"}
+  ]
+}
